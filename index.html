@@ -4,84 +4,138 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta name="description" content="Mihir Srivastava - Python, DevOps, and data pipeline engineer." />
+<meta name="theme-color" content="#17171a" />
 <title>Mihir Srivastava | Python &amp; DevOps Engineer</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=DM+Mono:wght@400;500&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-<!-- ===== TOP BAR: logo + three links (Contact opens the message popup) ===== -->
-<header class="top">
-  <div class="wrap bar">
-    <a class="logo" href="#info">/mihir</a>
-    <nav aria-label="Main navigation">
-      <a href="#info">Info</a>
-      <a href="#playground">Playground</a>
-      <a href="#contact" data-open>Contact</a>
-    </nav>
-    <a class="btn small" href="./assets/Mihir_Srivastava_Resume.pdf" target="_blank" rel="noreferrer">Resume ↗</a>
-  </div>
-</header>
+<!-- ===== SHARED DRAWINGS: the room scenes (built in script.js, section 0b) ===== -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="scenes"></defs></svg>
 
 <main>
-<!-- ===== INFO: intro, photo, buttons, social links ===== -->
-<section id="info" class="wrap hero">
-  <div>
-    <p class="mono">Mihir Srivastava, Python &amp; DevOps engineer in India</p>
-    <h1>I turn code into <mark>running systems.</mark></h1>
-    <p class="lead">I build things with code, automate the path to production, and keep exploring new technology, from cloud and backend systems to AI and Generative AI.</p>
-    <p class="mono">Currently into <b id="typed"></b><i class="cur"></i></p>
-    <div class="cta">
-      <a class="btn ink" href="#contact" data-open>Say hello</a>
-      <a class="btn" href="https://github.com/MihirShrivaastav" target="_blank" rel="noreferrer"><img src="./assets/github.svg" alt="" width="18" height="18" />GitHub ↗</a>
-      <a class="btn" href="https://www.linkedin.com/in/srivastava-mihir/" target="_blank" rel="noreferrer"><img src="./assets/linkedin.svg" alt="" width="18" height="18" />LinkedIn ↗</a>
-      <a class="btn" href="https://leetcode.com/u/mihirsrivastav/" target="_blank" rel="noreferrer"><img src="./assets/leetcode.svg" alt="" width="18" height="18" />LeetCode ↗</a>
+<!-- ===== LANDING: the word MIHIR in a window frame. Scrolling flies into the M.
+     The letters are drawn by script.js (section 0c). ===== -->
+<section class="gate" id="top" aria-label="Welcome">
+  <div class="stage" id="stage">
+    <div class="win" id="win">
+      <header class="chrome">
+        <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <nav aria-label="Main navigation">
+          <a href="#work">Work</a>
+          <a href="#about">About</a>
+          <a href="#contact">Contact</a>
+          <a href="./assets/Mihir_Srivastava_Resume.pdf" target="_blank" rel="noreferrer">Résumé</a>
+        </nav>
+      </header>
+      <div class="hero">
+        <h1><span class="sr">Mihir Srivastava. </span>Python &amp; DevOps engineer turning code into running systems</h1>
+        <p class="sub">I build things with code, automate the path to production, and keep exploring new technology, from cloud and backend systems to AI and Generative AI.</p>
+        <p class="status"><i aria-hidden="true"></i>Open to work · scroll to step inside the M</p>
+      </div>
     </div>
-  </div>
-  <div class="photo"><img src="./assets/mihir-srivastava.jpeg" alt="Mihir Srivastava" onerror="this.style.opacity=.1" /></div>
-</section>
-
-<!-- ===== ABOUT: bio, interests, hobbies ===== -->
-<section class="wrap about">
-  <h2>A bit about me</h2>
-  <div>
-    <p>I’m a technology enthusiast who enjoys building things with code and constantly exploring new technologies. I learn by building, experimenting and solving problems, and I’m always curious how technology can create practical solutions.</p>
-    <p class="mono">Interests</p>
-    <ul class="pills"><li>Software engineering</li><li>Backend development</li><li>Databases</li><li>APIs</li><li>Cloud computing</li><li>AI / Generative AI</li></ul>
-    <p class="mono">Away from the keyboard</p>
-    <ul class="pills alt"><li>Sketching</li><li>Guitar</li><li>Travelling</li><li>Sports</li></ul>
+    <svg class="word" id="word" role="img" aria-label="MIHIR" preserveAspectRatio="xMidYMid slice"></svg>
   </div>
 </section>
 
-<!-- ===== PLAYGROUND: draggable tool stickers (built in script.js) ===== -->
-<section id="playground" class="wrap">
-  <div class="phead">
-    <h2>Playground</h2>
-    <p>Drag my tools around.</p>
-    <button class="btn small" id="shuffle" type="button">Shuffle</button>
-  </div>
-  <div class="pg" id="pg" aria-label="Draggable tool stickers"></div>
-</section>
+<!-- ===== INSIDE THE M: the portfolio ===== -->
+<div class="inside" id="inside">
+  <header class="bar">
+    <a class="logo" href="#top" aria-label="Back out to the landing screen">MIHIR</a>
+    <nav aria-label="Sections">
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#experience" class="wide">Experience</a>
+      <a href="#contact">Contact</a>
+      <a href="./assets/Mihir_Srivastava_Resume.pdf" target="_blank" rel="noreferrer" class="wide">Résumé</a>
+    </nav>
+  </header>
 
-<!-- ===== WHAT I DO: cards are built from the list in script.js ===== -->
-<section class="wrap">
-  <h2>What I do</h2>
-  <div class="svc" id="svc"></div>
-</section>
+  <!-- WORK: one card per room, built from the "R" list in script.js -->
+  <section id="work" class="wrap">
+    <header class="shead"><h2>Work</h2><p>Five rooms, one behind each letter</p></header>
+    <div class="work" id="projects"></div>
+  </section>
 
-<!-- ===== CONTACT CALL TO ACTION ===== -->
-<section id="contact" class="wrap cta-big">
-  <h2>Got a role or a project?</h2>
-  <button class="btn ink big" type="button" data-open>Say hello</button>
-  <p class="mono"><span id="mail">mihir.srivastava001@gmail.com</span> <button class="copy" id="copy" type="button">Copy</button> &nbsp; <a href="tel:+917318191290">+91 73181 91290</a></p>
-</section>
+  <!-- ABOUT / EXPERIENCE / CONTACT (plain HTML, edit here) -->
+  <section class="wrap trio">
+    <article class="card" id="about">
+      <header><h2>About</h2><p>Bio and interests</p></header>
+      <p class="muted">I’m a technology enthusiast who enjoys building things with code and constantly exploring new technologies. I learn by building, experimenting and solving problems.</p>
+      <ul class="pills"><li>Software engineering</li><li>Backend</li><li>Databases</li><li>APIs</li><li>Cloud</li><li>AI / Generative AI</li></ul>
+      <p class="label">Away from the keyboard</p>
+      <ul class="pills alt"><li>Sketching</li><li>Guitar</li><li>Travelling</li><li>Sports</li></ul>
+    </article>
+
+    <article class="card" id="experience">
+      <header><h2>Experience</h2><p>Timeline</p></header>
+      <ol class="xp">
+        <li><b>2025 – now</b><div><h3>Software Engineer / DevOps</h3><p>Capgemini Engineering, client Volvo</p></div></li>
+        <li><b>2025</b><div><h3>DevOps Engineer Intern</h3><p>Capgemini Engineering</p></div></li>
+        <li><b>2025</b><div><h3>B.Tech, Computer Science</h3><p>Lovely Professional University</p></div></li>
+      </ol>
+      <p class="label">Certifications</p>
+      <ol class="xp small">
+        <li><b>2026</b><div><p>Claude Certified Architect – Professional, Anthropic</p></div></li>
+        <li><b>2025</b><div><p>Azure AI Fundamentals (AI-900), Microsoft</p></div></li>
+        <li><b>2025</b><div><p>AWS Certified Cloud Practitioner (CLF-C02)</p></div></li>
+      </ol>
+    </article>
+
+    <article class="card" id="contact">
+      <header><h2>Contact</h2><p>Got a role or a project?</p></header>
+      <p class="mail"><span id="mail">mihir.srivastava001@gmail.com</span></p>
+      <p class="muted"><button class="copy" id="copy" type="button">Copy email</button> <a href="tel:+917318191290">+91 73181 91290</a></p>
+      <div class="icons">
+        <a href="https://www.linkedin.com/in/srivastava-mihir/" target="_blank" rel="noreferrer" aria-label="LinkedIn" title="LinkedIn"><i style="--i:url(./assets/linkedin.svg)"></i></a>
+        <a href="https://github.com/MihirShrivaastav" target="_blank" rel="noreferrer" aria-label="GitHub" title="GitHub"><i style="--i:url(./assets/github.svg)"></i></a>
+        <a href="https://leetcode.com/u/mihirsrivastav/" target="_blank" rel="noreferrer" aria-label="LeetCode" title="LeetCode"><i style="--i:url(./assets/leetcode.svg)"></i></a>
+      </div>
+      <button class="btn solid" type="button" data-open>Say hello</button>
+    </article>
+  </section>
+
+  <!-- WHAT I DO: cards are built from the "S" list in script.js -->
+  <section class="wrap">
+    <div class="panel">
+      <header><h2>What I do</h2><p>Four things I get asked for</p></header>
+      <div class="svc" id="svc"></div>
+    </div>
+  </section>
+
+  <!-- PLAYGROUND: draggable tool stickers (built in script.js) -->
+  <section id="playground" class="wrap">
+    <div class="panel">
+      <header class="phead"><h2>Playground</h2><p>Drag my tools around</p><button class="btn small" id="shuffle" type="button">Shuffle</button></header>
+      <div class="pg" id="pg" aria-label="Draggable tool stickers"></div>
+    </div>
+  </section>
+
+  <footer><div class="wrap">
+    <span>© <span id="year"></span> Mihir Srivastava</span>
+    <a href="#top">Step back out ↑</a>
+  </div></footer>
+</div>
 </main>
 
-<footer><div class="wrap"><span>© <span id="year"></span> Mihir Srivastava</span><a href="#info">Back to top ↑</a></div></footer>
+<!-- ===== ROOM PAGE (the case study). Filled from the "R" list in script.js ===== -->
+<dialog class="room" id="room" aria-labelledby="rTitle">
+  <button class="x" id="rClose" type="button" aria-label="Close">✕</button>
+  <div class="rhero"><svg viewBox="0 0 1000 1000" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><use id="rScene" href="#s0" width="1000" height="1000" /></svg></div>
+  <article class="wrap rbody">
+    <p class="muted" id="rMeta"></p>
+    <h2 id="rTitle"></h2>
+    <dl class="facts" id="rFacts"></dl>
+    <div id="rBody"></div>
+    <div class="cta" id="rLinks"></div>
+    <button class="btn" id="rNext" type="button"></button>
+  </article>
+</dialog>
 
-<!-- ===== MESSAGE POPUP (opens from any "Say hello" / Contact link) ===== -->
+<!-- ===== MESSAGE POPUP (opens from any element with data-open) ===== -->
 <dialog id="dlg" aria-labelledby="dlgTitle">
   <form id="form">
     <input type="text" name="_honey" style="display:none" tabindex="-1" autocomplete="off" />
@@ -92,7 +146,7 @@
     </div>
     <label>Subject<input name="subject" /></label>
     <label>Message<textarea name="msg" required></textarea></label>
-    <button class="btn ink" type="submit">Send message</button>
+    <button class="btn solid" type="submit">Send message</button>
   </form>
 </dialog>
 <div class="toast" id="toast" role="status"></div>
