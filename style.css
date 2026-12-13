@@ -86,7 +86,7 @@ h1{font-size:clamp(1.3rem,2.4vw,2.1rem);font-weight:600;letter-spacing:-.025em;l
 .panel>header{display:flex;align-items:center;gap:.9rem;height:44px;padding:0 1.2rem;border-bottom:1.5px solid var(--line);font:400 .8rem var(--mono);color:var(--muted)}
 .panel .file{color:var(--text)}
 .panel .count{margin-left:auto}
-.pbody{display:grid;gap:clamp(1rem,2.4vw,1.7rem);align-content:start;padding:clamp(1.1rem,2.8vw,2.2rem);overflow-y:auto;overscroll-behavior:contain}
+.pbody{display:grid;gap:clamp(1rem,2.4vw,1.7rem);align-content:start;padding:clamp(1.1rem,2.8vw,2.2rem);overflow-y:auto}
 .phead{display:grid;gap:.35rem}
 .panel h2{font-size:clamp(1.6rem,3.6vw,2.6rem);font-weight:700;letter-spacing:-.035em;line-height:1.05;text-wrap:balance}
 .panel h3{font-size:1.08rem;font-weight:600;letter-spacing:-.01em;line-height:1.3}
